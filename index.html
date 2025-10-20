@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CSS 3D Clickable Flip Cards – Samsung Galaxy</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+        integrity="sha512-1JxQyQ6D6m2h8h9Oxp2qzF3n0yZr5p8s1iQ3r3IhQe1xD7OaN3QxZc1Q5y3h5YqjXWQ4yqg1t9xO0Xy7kqgZ0g=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<div class="wrapper">
+
+  <!-- Galaxy S24 Ultra -->
+  <div class="card">
+    <input type="checkbox" id="s24" class="more" aria-hidden="true">
+    <div class="content">
+      <div class="front" aria-labelledby="s24-title">
+        <div class="media"
+             style="background-image:url('https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80')"></div>
+        <div class="tint"></div>
+        <div class="inner">
+          <span class="badge"><i class="fa-solid fa-bolt"></i>&nbsp;Galaxy</span>
+          <h2 id="s24-title" class="title">Galaxy S24 Ultra</h2>
+          <label for="s24" class="button ghost" aria-hidden="true">Details</label>
+        </div>
+      </div>
+      <div class="back">
+        <div class="inner">
+          <div class="toprow">
+            <strong>Galaxy S24 Ultra</strong>
+            <div class="price">$1,199 <span class="small">from</span></div>
+          </div>
+          <ul class="features" aria-label="Key features">
+            <li><i class="fa-solid fa-wand-magic-sparkles"></i> Galaxy AI features</li>
+            <li><i class="fa-solid fa-pen-ruler"></i> S-Pen built-in</li>
+            <li><i class="fa-solid fa-camera"></i> 200MP Pro camera</li>
+            <li><i class="fa-solid fa-battery-full"></i> All-day battery</li>
+          </ul>
+          <div class="desc">
+            Meet the Galaxy S24 Ultra — a beast for power users. It rocks a 6.8″ 120 Hz LTPO AMOLED display, Snapdragon 8 Gen 3 chip, and a 200 MP quad camera setup. With its 5,000 mAh battery, it's built to last all day (or more).
+          </div>
+          <div class="actions">
+            <a class="button outline" role="button"
+               href="https://www.samsung.com/hu/smartphones/galaxy-s24-ultra/"
+               target="_blank" rel="noopener">Buy now</a>
+            <label for="s24" class="button return" aria-hidden="true">
+              <i class="fa-solid fa-rotate-left"></i>&nbsp;Back
+            </label>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Galaxy S24 -->
+  <div class="card">
+    <input type="checkbox" id="mid" class="more" aria-hidden="true">
+    <div class="content">
+      <div class="front" aria-labelledby="mid-title">
+        <div class="media"
+             style="background-image:url('https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1376&q=80')"></div>
+        <div class="tint"></div>
+        <div class="inner">
+          <span class="badge"><i class="fa-solid fa-star"></i>&nbsp;Flagship</span>
+          <h2 id="mid-title" class="title">Galaxy S24</h2>
+          <label for="mid" class="button ghost" aria-hidden="true">Details</label>
+        </div>
+      </div>
+      <div class="back">
+        <div class="inner">
+          <div class="toprow">
+            <strong>Galaxy S24</strong>
+            <div class="price">$799 <span class="small">from</span></div>
+          </div>
+          <ul class="features">
+            <li><i class="fa-solid fa-wand-magic-sparkles"></i> Galaxy AI tools</li>
+            <li><i class="fa-solid fa-display"></i> Dynamic AMOLED 120 Hz</li>
+            <li><i class="fa-solid fa-camera"></i> Triple camera</li>
+            <li><i class="fa-solid fa-battery-half"></i> All-day battery</li>
+          </ul>
+          <div class="desc">
+            Compact but powerful — smooth 120 Hz display, smart AI for calls and photos, and reliable cameras in a sleek body.
+          </div>
+          <div class="actions">
+            <a class="button outline" role="button"
+               href="https://www.samsung.com/hu/smartphones/galaxy-s24/"
+               target="_blank" rel="noopener">Buy now</a>
+            <label for="mid" class="button return" aria-hidden="true">
+              <i class="fa-solid fa-rotate-left"></i>&nbsp;Back
+            </label>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Galaxy A55 5G -->
+  <div class="card">
+    <input type="checkbox" id="a55" class="more" aria-hidden="true">
+    <div class="content">
+      <div class="front" aria-labelledby="a55-title">
+        <div class="media"
+             style="background-image:url('https://images.unsplash.com/photo-1598327105666-5b89351aff97?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80')"></div>
+        <div class="tint"></div>
+        <div class="inner">
+          <span class="badge"><i class="fa-solid fa-tag"></i>&nbsp;Value</span>
+          <h2 id="a55-title" class="title">Galaxy A55 5G</h2>
+          <label for="a55" class="button ghost" aria-hidden="true">Details</label>
+        </div>
+      </div>
+      <div class="back">
+        <div class="inner">
+          <div class="toprow">
+            <strong>Galaxy A55 5G</strong>
+            <div class="price">$449 <span class="small">from</span></div>
+          </div>
+          <ul class="features">
+            <li><i class="fa-solid fa-signal"></i> 5G connectivity</li>
+            <li><i class="fa-solid fa-display"></i> Super AMOLED 120Hz</li>
+            <li><i class="fa-solid fa-battery-three-quarters"></i> 5000mAh battery</li>
+            <li><i class="fa-solid fa-camera-rotate"></i> Triple-camera system</li>
+          </ul>
+          <div class="desc">
+            The everyday Galaxy: smooth 120 Hz screen, reliable triple cameras, and a battery that goes the distance.
+          </div>
+          <div class="actions">
+            <a class="button outline" role="button"
+               href="https://www.samsung.com/hu/smartphones/galaxy-a/galaxy-a55-5g-awesome-iceblue-128gb-sm-a556blbaeue/"
+               target="_blank" rel="noopener">Buy now</a>
+            <label for="a55" class="button return" aria-hidden="true">
+              <i class="fa-solid fa-rotate-left"></i>&nbsp;Back
+            </label>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
